@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BrainBoard</title>
+<link rel="stylesheet" href="style.css">
+<body class="detective">
+
+<canvas id="stars"></canvas><main id="surface"><div id="world"><svg id="threads" width="1" height="1"></svg><div id="items"></div><svg id="ink"></svg></div></main>
+<header><strong><i data-i="brand"></i>BrainBoard</strong><span class="sep"></span><button id="board"></button><small id="saved">Saved locally</small><div class="grow"></div><div id="actions"><button id="arrange">Organize</button><button id="draw">Draw</button><button id="time">Time Machine</button><button id="present">Present</button></div><button id="more">Tools ▾</button><button id="theme"></button><button id="generate" class="hot"><i data-i="spark"></i>Mind map</button></header>
+<nav id="tools"></nav>
+<footer><div id="history"></div><div id="hint"></div><div id="zoom"></div></footer>
+<div id="dock" hidden></div><div id="menu" hidden></div>
+<dialog id="modal"><form id="form"><h2></h2><div id="fields"></div><section><button type="button" id="cancel">Cancel</button><button class="hot" id="submit">Save</button></section></form></dialog>
+<input id="file" type="file" accept="image/*" hidden>
+<script src="app.js"></script></body></html>
